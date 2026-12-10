@@ -1,0 +1,244 @@
+body {
+    background-color: #0f172a;
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+main{
+    background-color: #0f172a;
+    width: 550px;
+    margin: auto;
+    padding: 30px;
+    margin-top: 50px;
+    border: 1px solid #00bfff;
+    border-radius: 15px;
+}
+h1 {
+    font-size: 28px;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: 3px;
+    color: #38bdf8;
+    text-shadow: 0 0 12px rgba(56, 189, 248, 0.35);
+}
+h2 {
+    font-size: 18px;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: 3px;
+    color: #38bdf8;
+    text-shadow: 0 0 12px rgba(56, 189, 248, 0.35);
+}
+h3 {
+    font-size: 18px;
+    font-weight: 800;
+    text-align: center;
+    letter-spacing: 2px;
+    color: #38bdf8;
+    text-shadow: 0 0 12px rgba(56, 189, 248, 0.35);
+}
+h4 {
+    font-size: 14px;
+    font-weight: 800;
+    text-align: justify;
+    letter-spacing: 2px;
+    color: #38bdf8;
+    text-shadow: 0 0 12px rgba(56, 189, 248, 0.35);
+}
+nav{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 1px solid #00bfff;
+}
+nav a{
+    background-color: #0C4B5B;
+    text-decoration: none;
+    color: white;
+    padding: 8px 16px;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: 600;
+    transition: 0.3s;
+}
+nav a.activo{
+    background-color: #00BFFF;
+    color: #0F172A;
+    box-shadow: 0 0 12px rgba(0, 191, 255, 0.5);
+}
+nav a:hover{
+    background-color: #00BFFF;
+    color: #0F172A;
+    transition: 0.3s;
+}
+.tarjeta1{
+    background-color: #263449;
+    border: 1px solid #00bfff;
+    border-radius: 10px;
+    padding: 15px;
+}
+.imagen{
+    text-align: center;
+}
+.tarjeta2{
+    background-color: #263449;
+    border: 1px solid #00bfff;
+    border-radius: 10px;
+    padding: 15px;
+}
+.sistemas-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    padding: 25px 10px;
+}
+.sistema-card {
+    width: 180px;
+    min-height: 230px;
+    padding: 20px;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    background: linear-gradient(
+        145deg,
+        #18283c,
+        #0f172a
+    );
+
+    border: 1px solid #00bfff;
+    border-radius: 15px;
+
+    text-align: center;
+    text-decoration: none;
+    color: white;
+
+    transition: all 0.3s ease;
+}
+.sistema-card img {
+    width: 80px;
+    height: 80px;
+    object-fit: contain;
+    margin-bottom: 10px;
+}
+.sistema-card h3 {
+    color: #38bdf8;
+    font-size: 20px;
+    margin: 8px 0;
+}
+.sistema-card p {
+    font-size: 13px;
+    color: #cbd5e1;
+}
+.sistema-card span {
+    color: #00bfff;
+    font-weight: bold;
+    font-size: 13px;
+    margin-top: 10px;
+}
+.sistema-card:hover {
+    transform: translateY(-8px);
+    background: #1e3a5f;
+    box-shadow: 0 0 18px rgba(0, 191, 255, 0.5);
+    border-color: #38bdf8;
+}
+.tarjeta3{
+    background-color: #263449;
+    border: 1px solid #00bfff;
+    border-radius: 10px;
+    padding: 15px;
+}
+.tarjeta3 table{
+    width: 100%;
+    border-collapse: collapse;
+    border: 1px solid #00bfff;
+    border-radius: 5px;
+    
+}
+.tarjeta3 th, td,tr{
+    padding: 10px 12px;
+    text-align: center;
+    font-size: 14px;
+    border: 1px solid #00bfff;;
+}
+.tarjeta3 th{
+    background-color: #0f172a;
+    border: 1px solid #00bfff;
+    color: white;
+    font-weight: 600;
+}
+.tarjeta4{
+    background-color: #263449;
+    border: 1px solid #00bfff;
+    border-radius: 10px;
+    padding: 15px;
+}
+.form-group{
+    margin-bottom: 15px;
+}
+label{
+    display: block;
+    font-weight: 700;
+    margin-bottom: 8px;
+    font-size: 15px;
+    color: #000;
+}
+input[type="text"], input[type="email"], textarea, input[type="tel"]{
+    width: 100%;
+    padding: 9px 12px;
+    border: 1px solid #000;
+    border-radius: 4px;
+    box-sizing: border-box;
+    background-color: #e1dbdb;
+    resize: none;
+    font-family: segoe ui, 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+button[type="submit"]{
+    background-color: #00BFFF;
+    color: #0F172A;
+    box-shadow: 0 0 12px rgba(0, 191, 255, 0.5);
+    color: #000;
+    padding: 10px 18px;
+    border: 1px solid #00bfff;
+    border-radius: 4px;
+    font-weight: bold;
+    transition: background-color 0.3s;
+    cursor: pointer;
+}
+button:hover{
+    background-color: #0C4B5B;
+}
+.tarjeta5{
+    background-color: #263449;
+    border: 1px solid #00bfff;
+    border-radius: 10px;
+    padding: 15px;
+}
+.h4taregt5{
+    text-align: center;
+}
+footer{
+    border-top: 1px solid #00bfff;
+    padding-top: 15px;
+    text-align: center;
+    margin-top: 15px;
+}
+.h4footer{
+    text-align: center;
+    font-size: 14px;
+    font-weight: 500px;
+    font-style: italic;
+    margin: 0;
+}
+footer p{
+    font-size: 12px;
+    font-weight: 500px;
+    font-style: italic;
+    margin: 0;
+}
